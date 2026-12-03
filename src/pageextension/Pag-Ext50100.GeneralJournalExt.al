@@ -8,7 +8,6 @@ pageextension 50100 "General Journal Ext" extends "General Journal"
             {
                 ApplicationArea = All;
             }
-
         }
         modify("External Document No.")
         {
